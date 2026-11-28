@@ -1,7 +1,10 @@
 # 药安心 · 家庭用药安全与适老提醒助手
 
 > **支付宝「智能体涌现奖」2026 首轮（「生活好帮手」个人赛道）参赛作品**  
+> **在线体验地址（零 Key 即开即用）：** https://losaveroad.github.io/yao-an-xin/ · **开源仓库：** https://github.com/LosAveRoad/yao-an-xin  
 > 10 秒看穿家庭药箱里的「隐形重复成分伤肝」与「致命药物/饮食冲突」，为父母提供大字版语音播报与一键分享提醒长图。
+
+![药安心实机界面预览](docs/yao-an-xin-showcase.png)
 
 ---
 
