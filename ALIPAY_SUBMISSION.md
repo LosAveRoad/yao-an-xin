@@ -1,7 +1,10 @@
 # 支付宝「智能体涌现奖」2026 首轮报名材料
 
 > **参赛赛道**：「生活好帮手」个人赛道  
-> **提交形态**：公开可访问 H5 / 移动端 WebView 轻应用（兼容支付宝「阿宝」内直接打开体验，零 API Key 失败风险）
+> **提交形态**：公开可访问 H5 / 移动端 WebView 轻应用（兼容支付宝「阿宝」内直接打开体验，零 API Key 失败风险）  
+> **在线体验地址（HTTPS 直达）**：https://losaveroad.github.io/yao-an-xin/  
+> **公开源码仓库**：https://github.com/LosAveRoad/yao-an-xin  
+> **1080p 演示视频（1分43秒）**：`yao-an-xin-demo-1080p.mp4`
 
 ---
 
